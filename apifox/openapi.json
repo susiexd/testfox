@@ -4332,8 +4332,8 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "properties": {}
+                  "properties": {},
+                  "type": "object"
                 }
               }
             },
